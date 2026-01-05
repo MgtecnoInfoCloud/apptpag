@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: apptpag
+  description: Aplicação Python que mostra o host e as horas, chamado apptpag
+  annotations:
+    github.com/project-slug: MgtecnoInfoCloud/apptpag
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
