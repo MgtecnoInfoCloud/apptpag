@@ -2,4 +2,4 @@ replicaCount: 1
 image:
   repository: mgsantos89/apptpag
   pullPolicy: IfNotPresent
-  tag: apptpag-dev-latest
+  tag: 0791ffb
